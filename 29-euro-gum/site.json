@@ -1,0 +1,141 @@
+{
+  "name": "Euro-gum",
+  "address": "Нарвская улица, 49а, Калининград",
+  "phone": "+7 (4012) 32-58-88",
+  "phones": [
+    "+7 (4012) 32-58-88",
+    "+7 (4012) 32-04-44",
+    "+7 (4012) 33-34-44",
+    "+7 (906) 231-04-44",
+    "+7 (4012) 30-04-44"
+  ],
+  "phoneHref": "tel:+74012325888",
+  "hours": "Пн — Вс: 09:00–19:00",
+  "source": "https://2gis.ru/kaliningrad/firm/5630027815353749",
+  "website": "https://euro-gum.ru",
+  "rating": "4.9",
+  "ratingCount": null,
+  "rubrics": [
+    "Легковой автосервис",
+    "Шиномонтаж",
+    "Шины и диски",
+    "Развал-схождение",
+    "Ремонт ходовой части автомобиля",
+    "Замена масла",
+    "Обслуживание автомобильных климатических систем",
+    "Автомобильные номера",
+    "Хранение шин"
+  ],
+  "dataStale": true,
+  "id": 29,
+  "folder": "29-euro-gum",
+  "port": 8129,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8129/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/29-euro-gum/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Шиномонтаж",
+      "detail": "Шиномонтаж",
+      "price": null,
+      "fromPrice": false,
+      "category": "tires",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Шины и диски",
+      "detail": "Шины и диски",
+      "price": null,
+      "fromPrice": false,
+      "category": "tires",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Развал-схождение",
+      "detail": "Развал-схождение",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Обслуживание автомобильных климатических систем",
+      "detail": "Обслуживание автомобильных климатических систем",
+      "price": null,
+      "fromPrice": false,
+      "category": "climate",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Автомобильные номера",
+      "detail": "Автомобильные номера",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Хранение шин",
+      "detail": "Хранение шин",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/5630027815353749/tab/reviews"
+}

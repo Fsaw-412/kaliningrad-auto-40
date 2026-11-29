@@ -1,0 +1,150 @@
+{
+  "name": "Гагарина 106",
+  "address": "Улица Юрия Гагарина, 106 к2, Калининград",
+  "phone": "+7 (981) 476-31-98",
+  "phones": [
+    "+7 (981) 476-31-98",
+    "+7 (981) 476-93-08"
+  ],
+  "phoneHref": "tel:+79814763198",
+  "hours": "Пн — Пт: 09:00–18:00; Суббота: 09:00–14:00; Воскресенье: выходной. По предварительному звонку.",
+  "source": "https://2gis.ru/kaliningrad/firm/5630027815203363",
+  "website": "https://gagarina106.ru",
+  "rating": "3.6",
+  "ratingCount": "81",
+  "rubrics": [
+    "Легковой автосервис",
+    "Грузовой автосервис",
+    "Ремонт спецтехники",
+    "Ремонт стартеров и генераторов",
+    "Ремонт бензиновых двигателей",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт дизельных двигателей",
+    "Ремонт АКПП",
+    "Ремонт МКПП",
+    "Компьютерная диагностика автомобилей"
+  ],
+  "dataStale": true,
+  "id": 33,
+  "folder": "33-gagarina-106",
+  "port": 8133,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8133/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/33-gagarina-106/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Грузовой автосервис",
+      "detail": "Грузовой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт спецтехники",
+      "detail": "Ремонт спецтехники",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт стартеров и генераторов",
+      "detail": "Ремонт стартеров и генераторов",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Ремонт дизельных двигателей",
+      "detail": "Ремонт дизельных двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Ремонт АКПП",
+      "detail": "Ремонт АКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Ремонт МКПП",
+      "detail": "Ремонт МКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-9",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/5630027815203363/tab/reviews"
+}

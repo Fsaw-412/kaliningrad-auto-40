@@ -1,0 +1,137 @@
+{
+  "name": "Дакар",
+  "address": "Проспект Победы, 194, Калининград",
+  "phone": "+7 (4012) 38-55-00",
+  "phones": [
+    "+7 (4012) 38-55-00"
+  ],
+  "phoneHref": "tel:+74012385500",
+  "hours": "Пн — Пт: 09:00–19:00; Суббота: 09:00–16:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001111020390",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "13",
+  "rubrics": [
+    "Легковой автосервис",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт дизельных двигателей",
+    "Ремонт бензиновых двигателей",
+    "Ремонт ходовой части автомобиля",
+    "Развал-схождение"
+  ],
+  "dataStale": false,
+  "id": 9,
+  "folder": "09-dakar",
+  "port": 8109,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8109/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/09-dakar/",
+  "priceNote": "Обновлено 29 января 2026",
+  "services": [
+    {
+      "id": "scan",
+      "title": "Профессиональная замена масла в ДВС",
+      "detail": "Профессиональная замена масла в ДВС — Мы предлагаем качественные масла и профессиональный сервис по замене масла и сопутствующих материалов! Цена не указана",
+      "price": null,
+      "priceLabel": "",
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 29 января 2026"
+    },
+    {
+      "id": "price-1",
+      "title": "Полный профессиональный спектр услуг по электрике",
+      "detail": "Полный профессиональный спектр услуг по электрике — Мы предлагаем профессиональный спектр услуг по автоэлектрике Цена не указана",
+      "price": null,
+      "priceLabel": "",
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 29 января 2026"
+    },
+    {
+      "id": "price-2",
+      "title": "Полный профессиональный спектр работ по подвески",
+      "detail": "Полный профессиональный спектр работ по подвески — Мы предлагаем полный профессиональный спектр работ и подбор запчастей по подвески Цена не указана",
+      "price": null,
+      "priceLabel": "",
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 29 января 2026"
+    },
+    {
+      "id": "rubric-3",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ремонт дизельных двигателей",
+      "detail": "Ремонт дизельных двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Развал-схождение",
+      "detail": "Развал-схождение",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001111020390/tab/reviews"
+}
