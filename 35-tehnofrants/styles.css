@@ -90,3 +90,6 @@
 
 @media(max-width:760px){.header .header-cta{position:fixed;top:auto;bottom:18px;right:18px;width:auto;min-width:135px;white-space:nowrap;z-index:50}.header .brand{max-width:calc(100vw - 110px);min-width:0}.header .brand>span:last-child{max-width:100%;overflow-wrap:anywhere}.header .brand-sub{letter-spacing:0;font-size:10px}}
 .opening-hours,.other-phones{line-height:1.7}.hero-topline{gap:20px}.hero-art.real-photo img{object-fit:cover}.service-bottom strong{overflow-wrap:anywhere}.review-card h3{font-size:24px;line-height:1.3}.hero-bottom .rating{min-width:0;flex-wrap:wrap}
+
+@media(min-width:1101px){.hero-copy p{max-width:520px}}
+
