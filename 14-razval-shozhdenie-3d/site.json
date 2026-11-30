@@ -1,0 +1,57 @@
+{
+  "name": "Развал-схождение 3D",
+  "address": "Узловая улица, 16Б, Калининград",
+  "phone": "+7 (4012) 33-33-38",
+  "phones": [
+    "+7 (4012) 33-33-38",
+    "+7 (906) 238-73-23"
+  ],
+  "phoneHref": "tel:+74012333338",
+  "hours": "Пн — Пт: 09:00–19:00; Суббота: 09:00–18:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001082017626",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "35",
+  "rubrics": [
+    "Развал-схождение"
+  ],
+  "dataStale": false,
+  "id": 14,
+  "folder": "14-razval-shozhdenie-3d",
+  "port": 8114,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8114/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/14-razval-shozhdenie-3d/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Развал-схождение",
+      "detail": "Развал-схождение",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001082017626/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001082017626/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001082017626/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001082017626/tab/reviews",
+  "sourceName": "Развал-схождение 3D",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

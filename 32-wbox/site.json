@@ -1,0 +1,116 @@
+{
+  "name": "Wbox",
+  "address": "1-я Большая Окружная, 255а, Калининград",
+  "phone": "+7 (952) 792-41-41",
+  "phones": [
+    "+7 (952) 792-41-41"
+  ],
+  "phoneHref": "tel:+79527924141",
+  "hours": "Пн — Пт: 08:00–17:00; Сб — Вс: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001085770387",
+  "website": "",
+  "rating": "4.9",
+  "ratingCount": "18",
+  "rubrics": [
+    "Легковой автосервис",
+    "Сварочные работы",
+    "Кузовной ремонт",
+    "Антикоррозийная обработка авто",
+    "Ремонт ходовой части автомобиля",
+    "Замена масла"
+  ],
+  "dataStale": false,
+  "id": 32,
+  "folder": "32-wbox",
+  "port": 8132,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8132/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/32-wbox/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Сварочные работы",
+      "detail": "Сварочные работы",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Кузовной ремонт",
+      "detail": "Кузовной ремонт",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Антикоррозийная обработка авто",
+      "detail": "Антикоррозийная обработка авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001085770387/tab/reviews",
+  "sourceName": "Wbox",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

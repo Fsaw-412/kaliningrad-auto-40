@@ -1,0 +1,116 @@
+{
+  "name": "Avtomex",
+  "address": "Улица Дзержинского, 59в, Калининград",
+  "phone": "+7 (931) 603-70-73",
+  "phones": [
+    "+7 (931) 603-70-73"
+  ],
+  "phoneHref": "tel:+79316037073",
+  "hours": "Пн — Сб: 09:00–19:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001045028956",
+  "website": "",
+  "rating": "4.8",
+  "ratingCount": "16",
+  "rubrics": [
+    "Легковой автосервис",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт стартеров и генераторов",
+    "Ремонт выхлопных систем",
+    "Сварочные работы"
+  ],
+  "dataStale": true,
+  "id": 28,
+  "folder": "28-avtomex",
+  "port": 8128,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8128/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/28-avtomex/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт стартеров и генераторов",
+      "detail": "Ремонт стартеров и генераторов",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт выхлопных систем",
+      "detail": "Ремонт выхлопных систем",
+      "price": null,
+      "fromPrice": false,
+      "category": "exhaust",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Сварочные работы",
+      "detail": "Сварочные работы",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001045028956/tab/reviews",
+  "sourceName": "Avtomex",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

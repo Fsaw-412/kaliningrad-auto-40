@@ -1,0 +1,105 @@
+{
+  "name": "Воркшоп39",
+  "address": "Московский проспект, 184 к1, Калининград",
+  "phone": "+7 (4012) 39-15-75",
+  "phones": [
+    "+7 (4012) 39-15-75",
+    "+7 (911) 459-15-75"
+  ],
+  "phoneHref": "tel:+74012391575",
+  "hours": "Пн — Пт: 09:30–19:00; Суббота: 09:30–18:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001050371234",
+  "website": "",
+  "rating": "4.9",
+  "ratingCount": "26",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт бензиновых двигателей",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт АКПП"
+  ],
+  "dataStale": true,
+  "id": 3,
+  "folder": "03-vorkshop39",
+  "port": 8103,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8103/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/03-vorkshop39/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001050371234/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001050371234/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001050371234/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001050371234/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт АКПП",
+      "detail": "Ремонт АКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001050371234/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001050371234/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001050371234/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001050371234/tab/reviews",
+  "sourceName": "Воркшоп39",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

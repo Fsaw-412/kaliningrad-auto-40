@@ -1,0 +1,152 @@
+{
+  "name": "Hybrid Garage",
+  "address": "Узловая улица, 16м, Калининград",
+  "phone": "+7 (911) 861-55-22",
+  "phones": [
+    "+7 (911) 861-55-22"
+  ],
+  "phoneHref": "tel:+79118615522",
+  "hours": "Пн — Вс: 07:00–20:00",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001079771691",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "16",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт электронных систем авто",
+    "Ремонт гибридных автомобилей",
+    "Автозвук",
+    "Компьютерная диагностика автомобилей",
+    "Замена масла",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт АКПП",
+    "Ремонт бензиновых двигателей"
+  ],
+  "dataStale": true,
+  "id": 25,
+  "folder": "25-hybrid-garage",
+  "port": 8125,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8125/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/25-hybrid-garage/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт электронных систем авто",
+      "detail": "Ремонт электронных систем авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт гибридных автомобилей",
+      "detail": "Ремонт гибридных автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Автозвук",
+      "detail": "Автозвук",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Ремонт АКПП",
+      "detail": "Ремонт АКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001079771691/tab/reviews",
+  "sourceName": "Hybrid Garage",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Форсаж",
+  "address": "Балтийский переулок, 1а, Калининград",
+  "phone": "+7 (911) 497-03-32",
+  "phones": [
+    "+7 (911) 497-03-32",
+    "+7 (911) 453-00-29",
+    "+7 (4012) 61-14-55"
+  ],
+  "phoneHref": "tel:+79114970332",
+  "hours": "Пн — Пт: 09:00–18:00; Сб — Вс: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/5630028815548841",
+  "website": "",
+  "rating": "4.6",
+  "ratingCount": "61",
+  "rubrics": [
+    "Кузовной ремонт",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт АКПП",
+    "Страхование"
+  ],
+  "dataStale": false,
+  "id": 12,
+  "folder": "12-forsazh",
+  "port": 8112,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8112/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/12-forsazh/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Кузовной ремонт",
+      "detail": "Кузовной ремонт",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/5630028815548841/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/5630028815548841/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт АКПП",
+      "detail": "Ремонт АКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/5630028815548841/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Страхование",
+      "detail": "Страхование",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630028815548841/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/5630028815548841/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/5630028815548841/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/5630028815548841/tab/reviews",
+  "sourceName": "Форсаж",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

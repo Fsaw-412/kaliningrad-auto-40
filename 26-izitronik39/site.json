@@ -1,0 +1,200 @@
+{
+  "name": "Изитроник39",
+  "address": "Улица Гайдара, 133Б, Калининград",
+  "phone": "+7 (4012) 38-66-54",
+  "phones": [
+    "+7 (4012) 38-66-54"
+  ],
+  "phoneHref": "tel:+74012386654",
+  "hours": "Пн — Вс: 10:00–12:00",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001043753560",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "11",
+  "rubrics": [
+    "Запчасти для иномарок",
+    "Ремонт АКПП",
+    "Контрактные автозапчасти",
+    "Ремонт бензиновых двигателей",
+    "Замена масла",
+    "Легковой автосервис",
+    "Ремонт электронных систем авто",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт МКПП"
+  ],
+  "dataStale": false,
+  "id": 26,
+  "folder": "26-izitronik39",
+  "port": 8126,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8126/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/26-izitronik39/",
+  "priceNote": "Обновлено 25 ноября 2026",
+  "services": [
+    {
+      "id": "scan",
+      "title": "Катушка зажигания (модуль) Opel, Cruze, Orlando",
+      "detail": "Катушка зажигания (модуль) Opel, Cruze, Orlando",
+      "price": 7500,
+      "priceLabel": "7 500–25 000 ₽",
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 25 ноября 2026"
+    },
+    {
+      "id": "price-1",
+      "title": "Opel робот Easytronic Правильное сцепление",
+      "detail": "Opel робот Easytronic Правильное сцепление",
+      "price": 16000,
+      "priceLabel": "16 000–38 000 ₽",
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 25 ноября 2026"
+    },
+    {
+      "id": "price-2",
+      "title": "Easytronic/робот opel: ремонт блоков/сцеплений/двс",
+      "detail": "Easytronic/робот opel: ремонт блоков/сцеплений/двс",
+      "price": 2000,
+      "priceLabel": "2 000–450 000 ₽",
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 25 ноября 2026"
+    },
+    {
+      "id": "price-3",
+      "title": "Клапанная крышка Opel, Cruze, Orlando",
+      "detail": "Клапанная крышка Opel, Cruze, Orlando",
+      "price": 10000,
+      "priceLabel": "10 000–250 000 ₽",
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 25 ноября 2026"
+    },
+    {
+      "id": "rubric-4",
+      "title": "Запчасти для иномарок",
+      "detail": "Запчасти для иномарок",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ремонт АКПП",
+      "detail": "Ремонт АКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Контрактные автозапчасти",
+      "detail": "Контрактные автозапчасти",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-9",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-10",
+      "title": "Ремонт электронных систем авто",
+      "detail": "Ремонт электронных систем авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-11",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-12",
+      "title": "Ремонт МКПП",
+      "detail": "Ремонт МКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001043753560/tab/reviews",
+  "sourceName": "Изитроник39",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

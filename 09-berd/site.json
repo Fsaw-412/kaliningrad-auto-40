@@ -1,0 +1,116 @@
+{
+  "name": "Берд",
+  "address": "Улица Горького, 223Б, Калининград",
+  "phone": "+7 (906) 239-66-69",
+  "phones": [
+    "+7 (906) 239-66-69"
+  ],
+  "phoneHref": "tel:+79062396669",
+  "hours": "Пн — Пт: 09:00–19:00; Суббота: 09:00–16:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001032724443",
+  "website": "",
+  "rating": "4.8",
+  "ratingCount": "21",
+  "rubrics": [
+    "Легковой автосервис",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт бензиновых двигателей",
+    "Ремонт дизельных двигателей",
+    "Замена масла"
+  ],
+  "dataStale": true,
+  "id": 9,
+  "folder": "09-berd",
+  "port": 8109,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8109/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/09-berd/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт дизельных двигателей",
+      "detail": "Ремонт дизельных двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001032724443/tab/reviews",
+  "sourceName": "Берд",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

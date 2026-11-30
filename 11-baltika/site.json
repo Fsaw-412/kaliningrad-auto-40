@@ -1,0 +1,176 @@
+{
+  "name": "Балтика",
+  "address": "Судостроительная улица, 13а к1, Калининград",
+  "phone": "+7 (909) 798-04-57",
+  "phones": [
+    "+7 (909) 798-04-57"
+  ],
+  "phoneHref": "tel:+79097980457",
+  "hours": "Пн — Вс: 09:00–19:00",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001041406766",
+  "website": "",
+  "rating": "4.9",
+  "ratingCount": "40",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт стартеров и генераторов",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт бензиновых двигателей",
+    "Компьютерная диагностика автомобилей",
+    "Сварочные работы",
+    "Антикоррозийная обработка авто",
+    "Ремонт дизельных двигателей",
+    "Кузовной ремонт",
+    "Обслуживание автомобильных климатических систем",
+    "Ремонт электронных систем авто"
+  ],
+  "dataStale": true,
+  "id": 11,
+  "folder": "11-baltika",
+  "port": 8111,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8111/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/11-baltika/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт стартеров и генераторов",
+      "detail": "Ремонт стартеров и генераторов",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Сварочные работы",
+      "detail": "Сварочные работы",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Антикоррозийная обработка авто",
+      "detail": "Антикоррозийная обработка авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Ремонт дизельных двигателей",
+      "detail": "Ремонт дизельных двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Кузовной ремонт",
+      "detail": "Кузовной ремонт",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-9",
+      "title": "Обслуживание автомобильных климатических систем",
+      "detail": "Обслуживание автомобильных климатических систем",
+      "price": null,
+      "fromPrice": false,
+      "category": "climate",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-10",
+      "title": "Ремонт электронных систем авто",
+      "detail": "Ремонт электронных систем авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001041406766/tab/reviews",
+  "sourceName": "Балтика",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

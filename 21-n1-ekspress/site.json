@@ -1,0 +1,116 @@
+{
+  "name": "N1-экспресс",
+  "address": "Портовая улица, 51 к2, Калининград",
+  "phone": "+7 (953) 511-11-95",
+  "phones": [
+    "+7 (953) 511-11-95"
+  ],
+  "phoneHref": "tel:+79535111195",
+  "hours": "Пн — Пт: 11:30–19:00; Сб — Вс: 12:00–19:00",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001110301060",
+  "website": "",
+  "rating": "4.7",
+  "ratingCount": "12",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт бензиновых двигателей",
+    "Замена масла",
+    "Обслуживание автомобильных климатических систем",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт ходовой части автомобиля"
+  ],
+  "dataStale": false,
+  "id": 21,
+  "folder": "21-n1-ekspress",
+  "port": 8121,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8121/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/21-n1-ekspress/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Обслуживание автомобильных климатических систем",
+      "detail": "Обслуживание автомобильных климатических систем",
+      "price": null,
+      "fromPrice": false,
+      "category": "climate",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001110301060/tab/reviews",
+  "sourceName": "N1-экспресс",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

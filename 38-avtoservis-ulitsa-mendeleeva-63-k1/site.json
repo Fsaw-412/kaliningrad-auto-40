@@ -1,0 +1,165 @@
+{
+  "name": "Автосервис (Улица Менделеева, 63 к1)",
+  "address": "Улица Менделеева, 63 к1, Калининград",
+  "phone": "+7 (963) 299-68-25",
+  "phones": [
+    "+7 (963) 299-68-25",
+    "+7 (909) 798-29-97"
+  ],
+  "phoneHref": "tel:+79632996825",
+  "hours": "Пн — Сб: 10:00–18:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001030394859",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "15",
+  "rubrics": [
+    "Ремонт ходовой части автомобиля",
+    "Замена масла",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт бензиновых двигателей",
+    "Ремонт стартеров и генераторов",
+    "Обслуживание автомобильных климатических систем",
+    "Легковой автосервис",
+    "Ремонт АКПП",
+    "Ремонт дизельных двигателей",
+    "Ремонт электронных систем авто"
+  ],
+  "dataStale": false,
+  "id": 38,
+  "folder": "38-avtoservis-ulitsa-mendeleeva-63-k1",
+  "port": 8138,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8138/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/38-avtoservis-ulitsa-mendeleeva-63-k1/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт стартеров и генераторов",
+      "detail": "Ремонт стартеров и генераторов",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Обслуживание автомобильных климатических систем",
+      "detail": "Обслуживание автомобильных климатических систем",
+      "price": null,
+      "fromPrice": false,
+      "category": "climate",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Ремонт АКПП",
+      "detail": "Ремонт АКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Ремонт дизельных двигателей",
+      "detail": "Ремонт дизельных двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-9",
+      "title": "Ремонт электронных систем авто",
+      "detail": "Ремонт электронных систем авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001030394859/tab/reviews",
+  "sourceName": "Автосервис",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

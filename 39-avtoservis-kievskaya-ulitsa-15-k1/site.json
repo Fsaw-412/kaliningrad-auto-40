@@ -1,0 +1,128 @@
+{
+  "name": "Автосервис (Киевская улица, 15 к1)",
+  "address": "Киевская улица, 15 к1, Калининград",
+  "phone": "+7 (952) 113-79-79",
+  "phones": [
+    "+7 (952) 113-79-79"
+  ],
+  "phoneHref": "tel:+79521137979",
+  "hours": "Пн — Пт: 09:00–19:00; Суббота: 09:00–14:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001017985418",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "13",
+  "rubrics": [
+    "Легковой автосервис",
+    "Автомобильные аккумуляторы",
+    "Ремонт ходовой части автомобиля",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт стартеров и генераторов",
+    "Ремонт бензиновых двигателей",
+    "Ремонт дизельных двигателей"
+  ],
+  "dataStale": true,
+  "id": 39,
+  "folder": "39-avtoservis-kievskaya-ulitsa-15-k1",
+  "port": 8139,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8139/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/39-avtoservis-kievskaya-ulitsa-15-k1/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Автомобильные аккумуляторы",
+      "detail": "Автомобильные аккумуляторы",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт стартеров и генераторов",
+      "detail": "Ремонт стартеров и генераторов",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Ремонт дизельных двигателей",
+      "detail": "Ремонт дизельных двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001017985418/tab/reviews",
+  "sourceName": "Автосервис",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

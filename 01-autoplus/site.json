@@ -1,0 +1,128 @@
+{
+  "name": "AutoPlus",
+  "address": "Артиллерийская улица, 16а к1, Калининград",
+  "phone": "+7 (4012) 42-24-44",
+  "phones": [
+    "+7 (4012) 42-24-44"
+  ],
+  "phoneHref": "tel:+74012422444",
+  "hours": "Пн — Сб: 10:00–20:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001068707702",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "37",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт МКПП",
+    "Замена масла",
+    "Ремонт рулевых реек",
+    "Ремонт бензиновых двигателей",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт электронных систем авто"
+  ],
+  "dataStale": false,
+  "id": 1,
+  "folder": "01-autoplus",
+  "port": 8101,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8101/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/01-autoplus/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт МКПП",
+      "detail": "Ремонт МКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт рулевых реек",
+      "detail": "Ремонт рулевых реек",
+      "price": null,
+      "fromPrice": false,
+      "category": "steering",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Ремонт электронных систем авто",
+      "detail": "Ремонт электронных систем авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001068707702/tab/reviews",
+  "sourceName": "AutoPlus",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Бумеr",
+  "address": "Улица Дзержинского, 158а, Калининград",
+  "phone": "+7 (4012) 50-32-77",
+  "phones": [
+    "+7 (4012) 50-32-77",
+    "+7 (952) 799-32-61",
+    "+7 (963) 292-86-52"
+  ],
+  "phoneHref": "tel:+74012503277",
+  "hours": "Пн — Пт: 09:30–19:00; Сб — Вс: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/5630027815214212",
+  "website": "",
+  "rating": "4.7",
+  "ratingCount": "19",
+  "rubrics": [
+    "Кузовной ремонт"
+  ],
+  "dataStale": true,
+  "id": 30,
+  "folder": "30-bumer",
+  "port": 8130,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8130/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/30-bumer/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Кузовной ремонт",
+      "detail": "Кузовной ремонт",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815214212/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/5630027815214212/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/5630027815214212/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/5630027815214212/tab/reviews",
+  "sourceName": "Бумеr",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

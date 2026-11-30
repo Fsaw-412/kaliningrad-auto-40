@@ -1,0 +1,68 @@
+{
+  "name": "Garazh_39",
+  "address": "Точный адрес уточните в карточке 2ГИС, Калининград",
+  "phone": "+7 (921) 619-99-11",
+  "phones": [
+    "+7 (921) 619-99-11"
+  ],
+  "phoneHref": "tel:+79216199911",
+  "hours": "Пн — Сб: 10:00–20:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001059184570",
+  "website": "",
+  "rating": "4.9",
+  "ratingCount": "19",
+  "rubrics": [
+    "Кузовной ремонт",
+    "Ремонт бензиновых двигателей"
+  ],
+  "dataStale": true,
+  "id": 35,
+  "folder": "35-garazh-39",
+  "port": 8135,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8135/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/35-garazh-39/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Кузовной ремонт",
+      "detail": "Кузовной ремонт",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001059184570/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001059184570/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001059184570/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001059184570/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001059184570/tab/reviews",
+  "sourceName": "Garazh_39",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

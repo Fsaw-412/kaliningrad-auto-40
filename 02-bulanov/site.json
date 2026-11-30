@@ -1,0 +1,167 @@
+{
+  "name": "Bulanov",
+  "address": "Советский проспект, 112 к3, Калининград",
+  "phone": "+7 (4012) 52-39-09",
+  "phones": [
+    "+7 (4012) 52-39-09",
+    "+7 (923) 481-88-16",
+    "+7 (4012) 31-10-01",
+    "+7 (929) 164-93-87"
+  ],
+  "phoneHref": "tel:+74012523909",
+  "hours": "Пн — Сб: 09:00–18:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001106067981",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "64",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт дизельных двигателей",
+    "Ремонт бензиновых двигателей",
+    "Ремонт стартеров и генераторов",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт выхлопных систем",
+    "Ремонт АКПП",
+    "Ремонт МКПП"
+  ],
+  "dataStale": false,
+  "id": 2,
+  "folder": "02-bulanov",
+  "port": 8102,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8102/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/02-bulanov/",
+  "priceNote": "Обновлено 19 октября 2026",
+  "services": [
+    {
+      "id": "scan",
+      "title": "Шиномонтаж",
+      "detail": "Шиномонтаж",
+      "price": 1000,
+      "priceLabel": "от 1 000 ₽",
+      "fromPrice": true,
+      "category": "tires",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 19 октября 2026"
+    },
+    {
+      "id": "price-1",
+      "title": "Развал-схождение",
+      "detail": "Развал-схождение",
+      "price": 1800,
+      "priceLabel": "от 1 800 ₽",
+      "fromPrice": true,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/prices",
+      "sourceLabel": "Прайс 2ГИС",
+      "priceUpdated": "Обновлено 19 октября 2026"
+    },
+    {
+      "id": "rubric-2",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт дизельных двигателей",
+      "detail": "Ремонт дизельных двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ремонт стартеров и генераторов",
+      "detail": "Ремонт стартеров и генераторов",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Ремонт выхлопных систем",
+      "detail": "Ремонт выхлопных систем",
+      "price": null,
+      "fromPrice": false,
+      "category": "exhaust",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Ремонт АКПП",
+      "detail": "Ремонт АКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-9",
+      "title": "Ремонт МКПП",
+      "detail": "Ремонт МКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001106067981/tab/reviews",
+  "sourceName": "Bulanov",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "name": "AGS Service",
+  "address": "Улица Горького, 113а, Калининград",
+  "phone": "+7 (911) 478-30-10",
+  "phones": [
+    "+7 (911) 478-30-10"
+  ],
+  "phoneHref": "tel:+79114783010",
+  "hours": "Пн — Пт: 09:00–20:00; Суббота: 10:00–16:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001036229740",
+  "website": "",
+  "rating": "4.6",
+  "ratingCount": "28",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт бензиновых двигателей",
+    "Ремонт дизельных двигателей",
+    "Тюнинг",
+    "Ремонт электронных систем авто",
+    "Ремонт рулевых реек",
+    "Шиномонтаж"
+  ],
+  "dataStale": true,
+  "id": 6,
+  "folder": "06-ags-service",
+  "port": 8106,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8106/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/06-ags-service/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт дизельных двигателей",
+      "detail": "Ремонт дизельных двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Тюнинг",
+      "detail": "Тюнинг",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ремонт электронных систем авто",
+      "detail": "Ремонт электронных систем авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Ремонт рулевых реек",
+      "detail": "Ремонт рулевых реек",
+      "price": null,
+      "fromPrice": false,
+      "category": "steering",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Шиномонтаж",
+      "detail": "Шиномонтаж",
+      "price": null,
+      "fromPrice": false,
+      "category": "tires",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001036229740/tab/reviews",
+  "sourceName": "AGS Service",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

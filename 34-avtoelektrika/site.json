@@ -1,0 +1,80 @@
+{
+  "name": "Автоэлектрика",
+  "address": "Улица Генерала Буткова, 19, Калининград",
+  "phone": "+7 (952) 796-23-33",
+  "phones": [
+    "+7 (952) 796-23-33"
+  ],
+  "phoneHref": "tel:+79527962333",
+  "hours": "Актуальный режим работы смотрите в карточке 2ГИС",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001064093906",
+  "website": "",
+  "rating": "4.7",
+  "ratingCount": "15",
+  "rubrics": [
+    "Ремонт электронных систем авто",
+    "Ремонт ходовой части автомобиля",
+    "Замена масла"
+  ],
+  "dataStale": true,
+  "id": 34,
+  "folder": "34-avtoelektrika",
+  "port": 8134,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8134/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/34-avtoelektrika/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Ремонт электронных систем авто",
+      "detail": "Ремонт электронных систем авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001064093906/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001064093906/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001064093906/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001064093906/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001064093906/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001064093906/tab/reviews",
+  "sourceName": "Автоэлектрика",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

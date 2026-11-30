@@ -1,0 +1,92 @@
+{
+  "name": "Автосервис (Улица Подполковника Емельянова, 319 к5)",
+  "address": "Улица Подполковника Емельянова, 319 к5, Калининград",
+  "phone": "+7 (911) 470-50-00",
+  "phones": [
+    "+7 (911) 470-50-00"
+  ],
+  "phoneHref": "tel:+79114705000",
+  "hours": "Пн — Сб: 08:30–20:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001091587061",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "11",
+  "rubrics": [
+    "Ремонт ходовой части автомобиля",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт бензиновых двигателей",
+    "Замена масла"
+  ],
+  "dataStale": true,
+  "id": 40,
+  "folder": "40-avtoservis-ulitsa-podpolkovnika-emelyanova-319-k5",
+  "port": 8140,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8140/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/40-avtoservis-ulitsa-podpolkovnika-emelyanova-319-k5/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091587061/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091587061/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091587061/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091587061/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001091587061/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001091587061/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001091587061/tab/reviews",
+  "sourceName": "Автосервис",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

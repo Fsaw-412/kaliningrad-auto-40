@@ -1,0 +1,68 @@
+{
+  "name": "39 колёс",
+  "address": "Автомобильная улица, 21, Калининград",
+  "phone": "+7 (909) 792-01-39",
+  "phones": [
+    "+7 (909) 792-01-39"
+  ],
+  "phoneHref": "tel:+79097920139",
+  "hours": "Пн — Пт: 09:00–18:00; Суббота: 09:00–15:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001067811016",
+  "website": "",
+  "rating": "4.7",
+  "ratingCount": "16",
+  "rubrics": [
+    "Шиномонтаж",
+    "Обслуживание автомобильных климатических систем"
+  ],
+  "dataStale": true,
+  "id": 31,
+  "folder": "31-39-kolyos",
+  "port": 8131,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8131/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/31-39-kolyos/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Шиномонтаж",
+      "detail": "Шиномонтаж",
+      "price": null,
+      "fromPrice": false,
+      "category": "tires",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001067811016/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Обслуживание автомобильных климатических систем",
+      "detail": "Обслуживание автомобильных климатических систем",
+      "price": null,
+      "fromPrice": false,
+      "category": "climate",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001067811016/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001067811016/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001067811016/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001067811016/tab/reviews",
+  "sourceName": "39 колёс",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

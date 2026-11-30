@@ -1,0 +1,225 @@
+{
+  "name": "Дом",
+  "address": "Улица Свердлова, 33, Калининград",
+  "phone": "+7 (4012) 76-84-47",
+  "phones": [
+    "+7 (4012) 76-84-47",
+    "+7 (906) 231-63-30"
+  ],
+  "phoneHref": "tel:+74012768447",
+  "hours": "Пн — Сб: 09:00–19:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/5630027815202903",
+  "website": "",
+  "rating": "4.6",
+  "ratingCount": "71",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт бензиновых двигателей",
+    "Ремонт ходовой части автомобиля",
+    "Ремонт стартеров и генераторов",
+    "Антикоррозийная обработка авто",
+    "Шиномонтаж",
+    "Развал-схождение",
+    "Кузовной ремонт",
+    "Сварочные работы",
+    "Ремонт АКПП",
+    "Шины и диски",
+    "Установка и ремонт автооптики",
+    "Хранение шин",
+    "Эвакуатор",
+    "Автохимия"
+  ],
+  "dataStale": true,
+  "id": 4,
+  "folder": "04-dom",
+  "port": 8104,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8104/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/04-dom/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Ремонт стартеров и генераторов",
+      "detail": "Ремонт стартеров и генераторов",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Антикоррозийная обработка авто",
+      "detail": "Антикоррозийная обработка авто",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Шиномонтаж",
+      "detail": "Шиномонтаж",
+      "price": null,
+      "fromPrice": false,
+      "category": "tires",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-6",
+      "title": "Развал-схождение",
+      "detail": "Развал-схождение",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-7",
+      "title": "Кузовной ремонт",
+      "detail": "Кузовной ремонт",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-8",
+      "title": "Сварочные работы",
+      "detail": "Сварочные работы",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-9",
+      "title": "Ремонт АКПП",
+      "detail": "Ремонт АКПП",
+      "price": null,
+      "fromPrice": false,
+      "category": "transmission",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-10",
+      "title": "Шины и диски",
+      "detail": "Шины и диски",
+      "price": null,
+      "fromPrice": false,
+      "category": "tires",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-11",
+      "title": "Установка и ремонт автооптики",
+      "detail": "Установка и ремонт автооптики",
+      "price": null,
+      "fromPrice": false,
+      "category": "electric",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-12",
+      "title": "Хранение шин",
+      "detail": "Хранение шин",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-13",
+      "title": "Эвакуатор",
+      "detail": "Эвакуатор",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-14",
+      "title": "Автохимия",
+      "detail": "Автохимия",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/5630027815202903/tab/reviews",
+  "sourceName": "Дом",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}

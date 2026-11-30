@@ -1,0 +1,116 @@
+{
+  "name": "Гараж 88",
+  "address": "2-й Грушевый проезд, 4, Калининград",
+  "phone": "+7 (921) 107-07-12",
+  "phones": [
+    "+7 (921) 107-07-12"
+  ],
+  "phoneHref": "tel:+79211070712",
+  "hours": "Пн — Пт: 09:00–18:00; Суббота: 10:00–14:00; Воскресенье: Выходной",
+  "source": "https://2gis.ru/kaliningrad/firm/70000001091586971",
+  "website": "",
+  "rating": "5",
+  "ratingCount": "10",
+  "rubrics": [
+    "Легковой автосервис",
+    "Ремонт ходовой части автомобиля",
+    "Замена масла",
+    "Компьютерная диагностика автомобилей",
+    "Ремонт бензиновых двигателей",
+    "Ультразвуковая мойка деталей"
+  ],
+  "dataStale": true,
+  "id": 23,
+  "folder": "23-garazh-88",
+  "port": 8123,
+  "checked": "2026-11-29",
+  "local": "http://localhost:8123/",
+  "public": "https://fsaw-412.github.io/kaliningrad-auto-40/23-garazh-88/",
+  "priceNote": null,
+  "services": [
+    {
+      "id": "scan",
+      "title": "Легковой автосервис",
+      "detail": "Легковой автосервис",
+      "price": null,
+      "fromPrice": false,
+      "category": "other",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-1",
+      "title": "Ремонт ходовой части автомобиля",
+      "detail": "Ремонт ходовой части автомобиля",
+      "price": null,
+      "fromPrice": false,
+      "category": "suspension",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-2",
+      "title": "Замена масла",
+      "detail": "Замена масла",
+      "price": null,
+      "fromPrice": false,
+      "category": "maintenance",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-3",
+      "title": "Компьютерная диагностика автомобилей",
+      "detail": "Компьютерная диагностика автомобилей",
+      "price": null,
+      "fromPrice": false,
+      "category": "diagnostics",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-4",
+      "title": "Ремонт бензиновых двигателей",
+      "detail": "Ремонт бензиновых двигателей",
+      "price": null,
+      "fromPrice": false,
+      "category": "engine",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    },
+    {
+      "id": "rubric-5",
+      "title": "Ультразвуковая мойка деталей",
+      "detail": "Ультразвуковая мойка деталей",
+      "price": null,
+      "fromPrice": false,
+      "category": "body",
+      "source": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/info",
+      "sourceLabel": "Направление из карточки 2ГИС",
+      "priceUpdated": null
+    }
+  ],
+  "sourceInfo": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/info",
+  "sourcePrices": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/prices",
+  "sourceReviews": "https://2gis.ru/kaliningrad/firm/70000001091586971/tab/reviews",
+  "sourceName": "Гараж 88",
+  "siteCheck": {
+    "status": "Собственный сайт не найден",
+    "checkedAt": "2026-11-29",
+    "methods": [
+      "Карточка 2ГИС",
+      "Поиск по названию, городу и контактам"
+    ],
+    "scope": "Соцсети и карточки справочников не считаются собственным сайтом. Отсутствие найденной ссылки не гарантирует отсутствия сайта в интернете."
+  },
+  "selection": {
+    "city": "Калининград",
+    "minRating": 4.5,
+    "minRatings": 10
+  }
+}
